@@ -1,2 +1,2 @@
-# BAN693-Capstone
-Vehicle Readiness Prediction and Dispatch Optimization
+# BAN693 – Vehicle Readiness Prediction
+Machine Learning for Next-Shift Vehicle Readiness Prediction
